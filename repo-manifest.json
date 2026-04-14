@@ -1,0 +1,124 @@
+{
+  "event": {
+    "name": "hack26",
+    "slug": "hack26",
+    "repo": "hack26",
+    "topics": [
+      "solution-centre",
+      "hack26",
+      "python",
+      "azure",
+      "power-bi",
+      "github",
+      "hackathon",
+      "innovation",
+      "data",
+      "artificial-intelligence",
+      "prototyping",
+      "collaboration",
+      "challenge1",
+      "large-language-models",
+      "machine-learning",
+      "natural-language-processing",
+      "risk-management",
+      "tacit-knowledge",
+      "heuristics",
+      "project-risk"
+    ],
+    "technologies": [
+      "python",
+      "azure",
+      "power-bi",
+      "github",
+      "large-language-models",
+      "machine-learning",
+      "natural-language-processing",
+      "streamlit",
+      "reportlab",
+      "pandas",
+      "microsoft-excel",
+      "dataverse",
+      "power-apps",
+      "power-automate",
+      "copilot-studio",
+      "jupyter",
+      "google-gemini",
+      "openpyxl",
+      "fuzzywuzzy",
+      "json",
+      "microsoft-copilot",
+      "office-365",
+      "project-scheduling-tools",
+      "microsoft-office",
+      "primavera-p6",
+      "document-analysis",
+      "knowledge-bases",
+      "search",
+      "pdfplumber",
+      "sentence-transformers"
+    ]
+  },
+  "visibility": {
+    "event_repo": "public",
+    "team_repos": "public"
+  },
+  "repos": [
+    {
+      "type": "team",
+      "challenge_name": "Risky Resource Routines: Pinpointing Patterns for Preventing Poor Practices",
+      "challenge_description": "This challenge, presented by Thales, focuses on improving project delivery by exposing and addressing poor resource planning and scheduling behaviours. Teams are invited to design behavioural analytics dashboards or tools that reveal hidden patterns in forecasting accuracy, resource over\u2011 and under\u2011utilisation, and reliance on generic placeholders, turning planning data into insight that drives better decisions and sustainable behaviour change.",
+      "challenge_slug": "challenge5",
+      "team_name": "Resource Behaviour Insights",
+      "team_slug": "b",
+      "name": "hack26-resource-behaviour-insights",
+      "child_repo_path": "submissions/hack26-challenge5-b",
+      "url": "https://github.com/Projecting-Success-Solutions-Portal/hack26-resource-behaviour-insights.git",
+      "description": "The team delivered a Power BI\u2013based behavioural analytics solution that visualises forecast accuracy and resource utilisation to expose poor planning practices. By cleaning and transforming milestone and financial data, they created interactive dashboards that highlight generic resource use, under\u2011utilisation, over\u2011allocation, and forecasting gaps, supported by Copilot\u2011enhanced behavioural insights.",
+      "key_outcomes": "Improved visibility of forecast versus actual utilisation; faster identification of inefficient or misleading resource plans; increased transparency for leaders and teams; stronger foundation for changing forecasting and resourcing behaviours.",
+      "important_files": [
+        {
+          "path": "Hack summary.docx",
+          "purpose": "Summarises data preparation steps, utilisation analysis, and key dashboard features."
+        },
+        {
+          "path": "Implementation Plan for Power BI Project Arches.docx",
+          "purpose": "Outlines the rollout approach and governance model for embedding the Power BI solution."
+        },
+        {
+          "path": "Q&As.docx",
+          "purpose": "Explains design decisions, data quality controls, and how the solution supports behavioural change."
+        }
+      ],
+      "required_fields": {
+        "summary": "A Power BI dashboard that exposes resource utilisation and forecasting behaviours.",
+        "problem": "Poor resource planning behaviours remain hidden in raw schedule and financial data.",
+        "approach": "Clean and transform planning data, calculate effective utilisation, and visualise behavioural patterns in Power BI.",
+        "deliverables": "Interactive Power BI dashboards, utilisation metrics, and an implementation plan."
+      },
+      "thumbnail_path": "Recordings of key features/Photo for Benefits.png",
+      "topics": [
+        "solution-centre",
+        "hack26",
+        "challenge5",
+        "power-bi",
+        "microsoft-copilot",
+        "data-visualisation",
+        "analytics",
+        "enterprise-data-platforms",
+        "resource-management",
+        "schedule-forecasting",
+        "behavioural-analytics",
+        "project-controls",
+        "data-quality"
+      ],
+      "technologies": [
+        "power-bi",
+        "microsoft-copilot",
+        "data-visualisation",
+        "analytics",
+        "enterprise-data-platforms"
+      ],
+      "members": []
+    }
+  ]
+}
